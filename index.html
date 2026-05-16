@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joistbook — The merged code in your pocket</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav>
+      <div class="brand"><span class="mark">J</span> Joistbook</div>
+      <div class="links"><a href="docs/PRD.md">PRD</a><a href="docs/CEO_REVIEW.md">CEO Review</a><a href="research/notes.md">Research</a></div>
+    </nav>
+    <section class="hero-grid">
+      <div>
+        <p class="eyebrow">AI code reference for residential inspectors</p>
+        <h1>The merged IRC + local amendment answer, in the crawl space.</h1>
+        <p class="lede">Joistbook gives field inspectors citation-backed answers with local override notes, offline access, and report-ready language — built for gloves, low light, and one-handed use.</p>
+        <div class="cta-row"><a class="button" href="#demo">Try the field workflow</a><a class="button secondary" href="docs/OFFICE_HOURS.md">Read diagnostic</a></div>
+      </div>
+      <div class="phone" aria-label="Mobile app mockup">
+        <div class="phone-top">Offline • Pinellas County, FL</div>
+        <div class="query">“Max riser height for residential stairs?”</div>
+        <div class="answer pass"><strong>Field takeaway</strong><br>Max riser height is 7 ¾ in unless the local amendment below applies. Measure largest riser variation too.</div>
+        <div class="cite"><b>IRC:</b> R311.7.5.1<br><b>Local:</b> County amendment 2025-04 confirms IRC baseline.</div>
+        <button>Save to report notes</button>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="metrics">
+      <div><span>9/10</span><p>Opportunity</p></div>
+      <div><span>9/10</span><p>Problem severity</p></div>
+      <div><span>6/10</span><p>Feasibility</p></div>
+      <div><span>$1M–$10M</span><p>ARR potential</p></div>
+    </section>
+
+    <section class="panel" id="demo">
+      <div class="section-head"><p class="eyebrow">Sample inspector dashboard</p><h2>Today’s field queue</h2></div>
+      <div class="dashboard">
+        <aside class="jobs">
+          <h3>Jobs</h3>
+          <button class="job active" data-job="0">08:30 • 1420 Oak Crawlspace</button>
+          <button class="job" data-job="1">10:15 • Egress window check</button>
+          <button class="job" data-job="2">13:40 • Deck guardrail follow-up</button>
+        </aside>
+        <div class="workspace">
+          <div class="card urgent"><p class="label">Current question</p><h3 id="question">Joist notch depth at bearing wall?</h3><p id="context">Jurisdiction: Pinellas County • Corpus v2026.05.16 • Structural module</p></div>
+          <div class="answer-card"><p class="label">Joistbook answer</p><h3 id="verdict">Verify notch is ≤ 1/4 joist depth at end bearing.</h3><p id="explain">The IRC baseline allows limited end notches. Local amendments do not override this section in the current corpus.</p><div class="citation" id="citation">IRC R502.8.1 • Local override: none found • Confidence: High</div></div>
+          <div class="kpi-grid"><div><b>18 sec</b><span>median lookup</span></div><div><b>94%</b><span>answers with opened citation</span></div><div><b>71%</b><span>saved to report</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="split">
+      <div class="panel"><p class="eyebrow">Narrow paid wedge</p><h2>Solo inspectors first</h2><ul><li>One amendment-heavy jurisdiction cluster.</li><li>Top 50 structural/stair/egress questions.</li><li>Offline cache for common field lookups.</li><li>Citation validator before generation.</li></ul></div>
+      <div class="panel"><p class="eyebrow">Moat</p><h2>Local override graph</h2><p>The defensible asset is not the chatbot. It is the maintained graph of baseline code sections, local amendments, effective dates, hierarchy rules, and field acceptance telemetry.</p></div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><p class="eyebrow">Offer ladder</p><h2>Pricing designed around trust</h2></div>
+      <div class="pricing">
+        <div><h3>Code Lookup Demo</h3><p class="price">Free</p><p>Top 10 sample questions by jurisdiction, built for lead capture and proof.</p></div>
+        <div class="featured"><h3>Solo Inspector</h3><p class="price">$49/mo</p><p>Unlimited lookups, offline top-50 cache, saved report notes.</p></div>
+        <div><h3>Small Firm</h3><p class="price">$199/mo</p><p>Team seats, shared notes, admin controls, priority support.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>Educational prototype. Not code-compliance, inspection, legal, or engineering advice.</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
